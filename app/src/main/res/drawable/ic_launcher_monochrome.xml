@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer water drop silhouette -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M54,24 C45,38 33,50 33,63 C33,74.6 42.4,84 54,84 C65.6,84 75,74.6 75,63 C75,50 63,38 54,24 Z M54,34 C60,44 68,53 68,63 C68,70.7 61.7,77 54,77 C46.3,77 40,70.7 40,63 C40,53 48,44 54,34 Z" />
+    <!-- Inner swimming fish silhouette -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M62,62 C59,57.5 52.5,57 48,60.5 L43,57 L44.5,62 L43,67 L48,63.5 C52.5,67 59,66.5 62,62 Z" />
+    <!-- Gentle wave crest under fish -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,70.5 C46,68.2 50,72.8 54,70.5 C58,68.2 62,72.8 66,70.5 L66,73.5 C62,75.8 58,71.2 54,73.5 C50,75.8 46,71.2 42,73.5 Z" />
+</vector>

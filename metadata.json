@@ -1,0 +1,6 @@
+{
+  "name": "AquaÇOMÜ",
+  "description": "ÇOMÜ öğrenci projesi: Türkiye 81 il çeşme suyu filtresi, hedef türe göre kurulum, basit bakım/üretim rehberi, fanus yasağı, zorunlu test ve risk raporu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
